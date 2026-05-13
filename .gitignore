@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# npm cache
+.npm_cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# 根目录下的散文件（已整理到 data/ 和 notebooks/ 目录）
+/dws_*.csv
+/e_commerce.csv
+/e_commerce_cleaned.csv
+/*项目实战*.ipynb
